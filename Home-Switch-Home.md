@@ -1,8 +1,9 @@
-# Bienvenido a la wiki de Home Switch Home!
+# Bienvenido a la wiki 
 
 
 
 ![HomeSwitchHome](https://i.ibb.co/tcwc8Z6/Texto.png)
+
 
 
 
