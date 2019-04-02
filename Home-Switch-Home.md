@@ -5,14 +5,16 @@
 ![HomeSwitchHome](https://i.ibb.co/tcwc8Z6/Texto.png)
 
 
+***
+
+**_“HOME SWITCH HOME”_** será una aplicación que funcionará en un entorno WEB que permitirá administrar y consultar la información residencias y tiempo compartidos en toda América a usuarios mayores de 18 años.
 
 
-### Proyecto del grupo **Desoft** (Grupo 12). <br>
-### _Una empresa de aplicaciones web_
+***
 
 
-
-
+### Proyecto a cargo del grupo **Desoft** (Grupo 12). <br>
+#### _Una empresa experta en el diseño y desarrollo de aplicaciones web y móviles._
 
 
 
