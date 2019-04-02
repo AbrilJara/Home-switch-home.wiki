@@ -7,7 +7,7 @@
 
 ***
 
-**_“HOME SWITCH HOME”_** será una aplicación que funcionará en un entorno WEB que permitirá administrar y consultar la información residencias y tiempo compartidos en toda América a usuarios mayores de 18 años.
+**_“HOME SWITCH HOME”_** será una aplicación que funcionará en un entorno WEB. La misma permitirá administrar y consultar la información residencias y tiempo compartidos en toda América a usuarios mayores de 18 años.
 
 
 ***
