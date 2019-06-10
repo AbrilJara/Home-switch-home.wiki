@@ -1,4 +1,4 @@
-## Daily Meeting 13/05/2019 :
+## Daily Meeting 13/05/2019:
 
 _¿Que se hizo ayer?_
 
@@ -12,7 +12,34 @@ _Problemas_
 
 Al correr el sistema Home Switch Home no nos reconoció el programa Laravel a Cesar ni a mi, hemos descargado nuevamente el Composser para solucionarlo e instalar nuevamente Laravel y continuar trabajando normalmente.
 
-## Daily Meeting 04/06/2019 : 
+## Daily Meeting 16/05/2019:
+
+_¿Que se hizo ayer?_ 
+
+Rodrigo y Cesar trabajando en el "Crear Hospedaje" y "Cerrar subasta" 
+
+_¿Que se va a hacer hoy?
+Traemos a la consulta del día Jueves en el horario de practica dudas puntuales sobre pila de productos en cuanto a reglas de negocios y dependencias 
+
+_Problemas_ 
+
+Surgieron algunas complicaciones en el "Pujar". La solución la hemos encontrado al resolver que a la hora de pujar cualquier participante va a crear automáticamente un ID, ejemplo: ID:1.
+
+## Daily Meeting 21/05/2019:  
+
+_¿Que se hizo ayer?_
+
+Se ha trabajado en la parte de la visualización del sistema, botones en el Home del proyecto para el uso del administrador. Se ha trabajado también sobre las historias: 'Listar hospedajes', 'Modificar Hospedaje' y 'eliminar hospedaje' siempre intentando llevar los mas acorde posible a las regla de negocios y dependencias de la Pila de productos. 
+
+_¿Que se va a hacer hoy?_
+
+Hoy traemos a Julieta el proyecto para mostrar y probar y corregir aquello que sea necesario.
+
+_Problemas_
+
+ha surgido en cuanto a las historias trabajadas últimamente, en el modificar y eliminar el tema de las 'reservas' historia que trabajaremos en próxima demo también surgio el planteo de el orden del Listar hospedajes, que finalmente lo haremos en orden de fecha de publicacion. Ultilizando un "ORDER BY fecha" para ordenar correctamente el listado de hospedajes.
+
+## Daily Meeting 04/06/2019: 
 
 _¿Que se hizo ayer?_
  
