@@ -1,3 +1,17 @@
+## Daily Meeting 13/05/2019 :
+
+_¿Que se hizo ayer?_
+
+Hemos repartido tareas dividiendo el trabajo en partes: backend (Rodrigo) frontend (Cesar) y pila de productos(Mariano)
+
+_¿Que se va a hacer hoy?_
+
+Probando las historias del usuario en el sistema: Crear subasta, ver Detalle subasta, Crear Hospedaje.
+
+_Problemas_ 
+
+Al correr el sistema Home Switch Home no nos reconoció el programa Laravel a Cesar ni a mi, hemos descargado nuevamente el Composser para solucionarlo e instalar nuevamente Laravel y continuar trabajando normalmente.
+
 ## Daily Meeting 04/06/2019 : 
 
 _¿Que se hizo ayer?_
