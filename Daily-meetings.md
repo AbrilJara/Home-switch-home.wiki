@@ -54,3 +54,17 @@ _Problemas_
 Mantener los datos en los formularios fue mas difícil de lo esperado.
 Se tiene que pensar como va a impactar en el sistema la adición de fechas de inicio y fin de subasta.
 Se tiene que modificar la base de datos. Habrá que modificar los objetos creados para la demo del próximo sprint.
+
+## Daily Meeting 10/06/2019: 
+
+_¿Que se hizo ayer?_
+ 
+Se trabajo en la parte de visual de algunos requerimientos relacionados con el usuario del sistema (registro, ver perfil e iniciar sesión).
+
+_¿Que se va a hacer hoy?_
+ 
+Hacer el backend de las historias de usuario en las que se trabajó ayer. 
+
+_Problemas_
+ 
+No habría problema ya que se a trabajado en otros requerimientos muy similares.
