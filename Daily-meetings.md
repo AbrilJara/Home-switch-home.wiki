@@ -18,7 +18,8 @@ _¿Que se hizo ayer?_
 
 Rodrigo y Cesar trabajando en el "Crear Hospedaje" y "Cerrar subasta" 
 
-_¿Que se va a hacer hoy?
+_¿Que se va a hacer hoy?_
+
 Traemos a la consulta del día Jueves en el horario de practica dudas puntuales sobre pila de productos en cuanto a reglas de negocios y dependencias 
 
 _Problemas_ 
@@ -68,3 +69,15 @@ Hacer el backend de las historias de usuario en las que se trabajó ayer.
 _Problemas_
  
 No habría problema ya que se a trabajado en otros requerimientos muy similares.
+
+## Daily Meeting 18/06/2019: 
+
+_¿Que se hizo ayer?_
+ 
+Se terminó de aplicar todos los detalles discutidos en la última reunión con el cliente.
+
+_¿Que se va a hacer hoy?_
+ 
+Probar el sistema ajustándolo a las historias de usuario y arreglar errores.
+
+_Problemas_
