@@ -38,7 +38,7 @@ Hoy traemos a Julieta el proyecto para mostrar y probar y corregir aquello que s
 
 _Problemas_
 
-ha surgido en cuanto a las historias trabajadas últimamente, en el modificar y eliminar el tema de las 'reservas' historia que trabajaremos en próxima demo también surgio el planteo de el orden del Listar hospedajes, que finalmente lo haremos en orden de fecha de publicacion. Ultilizando un "ORDER BY fecha" para ordenar correctamente el listado de hospedajes.
+Ha surgido en cuanto a las historias trabajadas últimamente, en el modificar y eliminar el tema de las 'reservas' historia que trabajaremos en próxima demo. También surgio el planteo de el orden del Listar hospedajes, que finalmente lo haremos en orden de fecha de publicacion. Ultilizando un "ORDER BY fecha" para ordenar correctamente el listado de hospedajes.
 
 ## Daily Meeting 04/06/2019: 
 
@@ -81,3 +81,5 @@ _¿Que se va a hacer hoy?_
 Probar el sistema ajustándolo a las historias de usuario y arreglar errores.
 
 _Problemas_
+
+Alguno problemas ajustando la interfaz y realizando la búsqueda por un rango de tiempo.
