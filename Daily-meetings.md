@@ -82,4 +82,4 @@ Probar el sistema ajustándolo a las historias de usuario y arreglar errores.
 
 _Problemas_
 
-Alguno problemas ajustando la interfaz y realizando la búsqueda por un rango de tiempo.
+Alguno problemas ajustando la interfaz y realizando la búsqueda por un rango de tiempo. Hubo problemas al crear notificación de que la subasta se encuentra en fecha de puja.
