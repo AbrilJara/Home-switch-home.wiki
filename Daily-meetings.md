@@ -87,9 +87,11 @@ Alguno problemas ajustando la interfaz y realizando la búsqueda por un rango de
 ## Daily Meeting 28/06/2019:
 
 _¿Que se hizo ayer?_
+
 Se conocio la nueva pila de productos, que se llevara a cabo para la demo final. 
 
 _¿Que se va a hacer hoy?_
+
 Se estudiara la dificultad de cada requerimiento agregado para puntuar las historias de usuario.
 
 ## Daily Meeting 03/07/2019:
