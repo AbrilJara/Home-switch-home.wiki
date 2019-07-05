@@ -95,7 +95,9 @@ Se estudiara la dificultad de cada requerimiento agregado para puntuar las histo
 ## Daily Meeting 03/07/2019:
 
 _¿Que se hizo ayer?_
+
 El equipo se junto para puntuar las historias de usuario. Se agregaro una historia de usuario nueva. 
 
 _¿Que se va a hacer hoy?_
+
 Se comenzara por las correcciones del ultimo sprint. Y empezaran a completarse las historias de usuario agregadas recientemente para luego avanzar con en el backend y el frontend.
